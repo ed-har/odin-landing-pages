@@ -1,3 +1,171 @@
 body {
-    background-color: black;
+    font-family: Roboto, sans-serif;
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 16px;
+}
+
+body section{
+    flex: 1;
+}
+
+.flex-row{
+    display: flex;
+    flex-direction: row;
+    gap: 16px;
+}
+
+.content-padding {
+    padding-left: 20vh;
+    padding-right: 20vh;
+}
+
+
+button {
+    padding: 12px;
+    min-width: 100px;
+    border: 0.5px solid #3882F6 ;
+    border-radius: 10%;
+}
+
+#header {
+    height: 72px;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#header > ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    justify-content: center;
+    align-items: center;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+h1,
+h2,
+h3,
+p {
+    margin: 0;
+}
+
+#header > h1 {
+    color: #F9FAF8;
+    font-size: 24px;
+}
+
+#hero > div > h1 {
+    color: #F9FAF8;
+    font-size: 48px;
+    font-weight: 900;
+}
+
+#hero > div > p {
+    color: #E5E7EB;
+    font-size: 18px;
+}
+
+img {
+    max-height: 240px;
+    width: auto;
+}
+
+#information {
+    text-align: center;
+}
+
+#information > h2 {
+    color: #1F2937;
+    font-size: 36px;
+    font-weight: 900;
+}
+
+#information .flex-row {
+    width: auto;
+    gap: 16px;
+    margin: 8px;
+    justify-content: center;
+    align-items: center;
+}
+
+#information div .card-container {
+    display: flex;
+    direction: column;
+}
+
+.blue-box {
+    max-width: 160px;
+    height: 120px;
+    border: 1px solid #3882F6;
+    border-radius: 5%;
+}
+
+#testimonial {
+    font-size: 36px;
+    font-weight: light;
+    font-style: italic;
+    color: #1F2937;
+    align-content: center;
+}
+
+#testimonial p {
+    margin-left: 5vw;
+    margin-right: 5vw;
+    margin-bottom: 16px;
+}
+
+#testimonial #person {
+    font-size: 20px;
+    font-weight: 900;
+    font-style: normal;
+    text-align: end;
+}
+
+#sign-up {
+    margin: 0 auto;
+    align-content: center;
+}
+
+#sign-up div {
+    min-width: 400px;
+    padding: 16px 64px;
+    gap: 16px;
+    border: 2px solid #3882F6;
+    border-radius: 10px;
+    justify-content: space-around;
+    align-items: center;
+}
+
+#sign-up button {
+    height: fit-content;
+    border-color: white;
+}
+
+#footer {
+    flex: 0;
+    min-height: 72px;
+    text-align: center;
+    align-content: center;
+}
+
+.dark-bg {
+    background-color: #1F2937;
+    color: white;
+}
+
+.grey-bg {
+    background-color: #E5E7EB;
+}
+
+.blue-bg {
+    background-color: #3882F6;
+    color: white;
 }
