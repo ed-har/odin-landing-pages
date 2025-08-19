@@ -10,8 +10,8 @@
 
 <body>
 
-    <section class="dark-bg">
-        <div id="header" class="flex-row content-padding">
+    <section id="main" class="dark-bg content-padding">
+        <div id="header" class="flex-row">
             <h1>Header Logo</h1>
             <ul class="flex-row">
                 <li><a href="index.html">header link one</a></li>
@@ -20,16 +20,17 @@
             </ul>
         </div>
 
-        <div id="hero" class="flex-row content-padding">
-            <div>
+        <div id="hero" class="flex-row">
+            <div id="hero-text">
                 <h1>This Website is Awesome</h1>
                 <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Hic dolorum laudantium labore ipsum
                     provident
-                    nisi asperiores, minus voluptate, natus quas id sed eaque quisquam nemo aspernatur mollitia.
-                    Consequatur, explicabo reiciendis?</p>
+                    nisi asperiores.</p>
                 <button class="blue-bg">Sign up</button>
             </div>
-            <p>This is a placeholder for an image.</p>
+            <div id="hero-img">
+                <img src="images/No-Image-Placeholder.svg"="This is a placeholder">
+            </div>
         </div>
     </section>
 
@@ -63,7 +64,7 @@
         <p id="person">-Thor, God of Thunder</p>
     </section>
 
-    <section id="sign-up" class="content-padding">
+    <section id="sign-up">
         <div class="blue-bg flex-row">
             <div>
                 <h3>Call to action! It's time!</h3>
@@ -73,7 +74,7 @@
         </div>
     </section>
 
-    <section id="footer" class="dark-bg content-padding">
+    <section id="footer" class="dark-bg">
         <p>Copyright &reg; The Odin Project 2021</p>
     </section>
 </body>
