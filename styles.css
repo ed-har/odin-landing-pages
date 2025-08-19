@@ -19,8 +19,7 @@ body section{
 }
 
 .content-padding {
-    padding-left: 20vh;
-    padding-right: 20vh;
+    padding-left: 20vh; padding-right: 20vh;
 }
 
 
@@ -80,32 +79,33 @@ img {
 
 #information {
     text-align: center;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    padding-top: 32px;
 }
 
-#information > h2 {
+#information h2 {
     color: #1F2937;
     font-size: 36px;
     font-weight: 900;
+    margin-bottom: 16px;
 }
 
-#information .flex-row {
-    width: auto;
-    gap: 16px;
-    margin: 8px;
-    justify-content: center;
-    align-items: center;
-}
-
-#information div .card-container {
+#information li {
+    width: 160px;
+    flex: 1;
+    list-style: none;
     display: flex;
-    direction: column;
+    flex-direction: column;
+    margin: 0 16px;
 }
 
 .blue-box {
-    max-width: 160px;
-    height: 120px;
-    border: 1px solid #3882F6;
-    border-radius: 5%;
+    height: 160px;
+    border: 5px solid #3882F6;
+    border-radius: 10px;
+    margin-bottom: 8px;
 }
 
 #testimonial {
@@ -114,6 +114,7 @@ img {
     font-style: italic;
     color: #1F2937;
     align-content: center;
+    padding-top: 32px;
 }
 
 #testimonial p {
@@ -131,6 +132,7 @@ img {
 
 #sign-up {
     margin: 0 auto;
+    padding: 32px 0;
     align-content: center;
 }
 
